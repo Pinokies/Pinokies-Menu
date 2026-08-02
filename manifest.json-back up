@@ -1,0 +1,59 @@
+ {
+  "id": "/index.html",
+  "name": "Pinokies",
+  "short_name": "Pinokies",
+  "lang": "en-PH",
+  "description": "Coffee • Milk Tea • Baking Supplies • Party Needs",
+  "start_url": "./index.html",
+  "display": "standalone",
+
+  "shortcuts": [
+  {
+    "name": "View Menu",
+    "short_name": "Menu",
+    "description": "Open Pinokies Digital Menu",
+    "url": "./index.html#menu"
+  },
+  {
+    "name": "Find Location",
+    "short_name": "Location",
+    "description": "Find Pinokies Store Location",
+    "url": "./index.html#contact"
+  },
+  {
+    "name": "Contact Us",
+    "short_name": "Contact",
+    "description": "Contact Pinokies",
+    "url": "./index.html#contact"
+  }
+],
+  "background_color": "#1b2f6a",
+  "theme_color": "#1b2f6a",
+  "orientation": "portrait",
+  "icons": [
+  {
+    "src": "images/icon-192.png",
+    "sizes": "192x192",
+    "type": "image/png"
+  },
+  {
+    "src": "images/icon-512.png",
+    "sizes": "512x512",
+    "type": "image/png"
+  }
+],
+
+"screenshots": [
+  {
+    "src": "images/screenshot-wide.png",
+    "sizes": "1280x720",
+    "type": "image/png",
+    "form_factor": "wide"
+  },
+  {
+    "src": "images/screenshot-mobile.png",
+    "sizes": "390x844",
+    "type": "image/png"
+  }
+]
+}

@@ -1,0 +1,883 @@
+/* ==========================
+   PINOKIES DIGITAL MENU V3
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#f8f5ef;
+
+    color:#1b2f6a;
+
+}
+
+
+/* ================= HEADER ================= */
+
+header{
+
+    position:sticky;
+
+    top:0;
+
+    z-index:999;
+
+    background:white;
+
+    box-shadow:0 3px 15px rgba(0,0,0,.08);
+
+    padding:20px;
+
+}
+
+.logo-area{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.logo{
+
+    width:130px;
+
+}
+
+.logo-area h1{
+
+    font-size:42px;
+
+}
+
+.logo-area p{
+
+    color:#666;
+
+}
+
+
+/* ================= NAVIGATION ================= */
+
+nav{
+
+    margin-top:20px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+}
+
+nav a{
+
+    text-decoration:none;
+
+    color:white;
+
+    background:#1b2f6a;
+
+    padding:12px 22px;
+
+    border-radius:40px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    background:#d4af37;
+
+    color:#1b2f6a;
+
+    transform:translateY(-3px);
+
+}
+
+
+/* ================= HERO ================= */
+
+.hero{
+
+    text-align:center;
+
+    padding:70px 20px;
+
+}
+
+.cover{
+
+    width:95%;
+
+    max-width:950px;
+
+    border-radius:25px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+
+    transition:0.3s ease;
+
+}
+
+
+.cover:hover{
+
+    transform:scale(1.02);
+
+}
+
+.hero h2{
+
+    margin-top:35px;
+
+    font-size:42px;
+
+}
+
+.hero p{
+
+    margin-top:15px;
+
+    font-size:20px;
+
+}
+
+#startBtn{
+
+    margin-top:35px;
+
+    background:#1b2f6a;
+
+    color:white;
+
+    border:none;
+
+    border-radius:40px;
+
+    padding:16px 45px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s ease;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+
+#startBtn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 25px rgba(0,0,0,.25);
+
+}
+
+#startBtn:hover{
+
+    background:#d4af37;
+
+    color:#1b2f6a;
+
+}
+
+
+/* ================= MENU ================= */
+
+#menu{
+
+    padding:80px 20px;
+
+    text-align:center;
+
+}
+
+#menu h2{
+
+    font-size:42px;
+
+    margin-bottom:45px;
+
+    color:#1b2f6a;
+
+}
+
+.slider-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.slider{
+
+    width:90%;
+
+    max-width:900px;
+
+}
+
+.slide{
+
+    display:none;
+
+    width:100%;
+
+    border-radius:25px;
+
+    cursor:pointer;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.20);
+
+    transition:0.3s ease;
+
+}
+
+
+.slide.active{
+
+    display:block;
+
+}
+
+
+.slide:hover{
+
+    transform:scale(1.01);
+
+}
+
+
+/* ================= BUTTONS ================= */
+
+.nav-btn{
+
+    width:60px;
+
+    height:60px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#1b2f6a;
+
+    color:white;
+
+    font-size:30px;
+
+    cursor:pointer;
+
+    transition:0.3s ease;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.18);
+
+}
+
+
+.nav-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 25px rgba(0,0,0,.25);
+
+}
+
+.nav-btn:hover{
+
+    background:#d4af37;
+
+    color:#1b2f6a;
+
+}
+
+
+/* ================= DOTS ================= */
+
+.dots{
+
+    margin-top:25px;
+
+}
+
+.dot{
+
+    width:13px;
+
+    height:13px;
+
+    display:inline-block;
+
+    margin:6px;
+
+    border-radius:50%;
+
+    background:#cfcfcf;
+
+}
+
+.dot.active{
+
+    background:#1b2f6a;
+
+}
+
+
+/* ================= CONTACT ================= */
+
+#contact{
+
+    background:white;
+
+    margin-top:60px;
+
+    padding:70px 20px;
+
+    text-align:center;
+
+}
+
+#contact h2{
+
+    font-size:36px;
+
+    margin-bottom:35px;
+
+}
+
+.contact-card{
+
+    padding:30px;
+
+    max-width:600px;
+
+    margin:auto;
+
+    background:white;
+
+    border-radius:25px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+
+.contact-card p{
+
+    margin:15px 0;
+
+    font-size:18px;
+
+}
+
+
+/* ================= IMAGE VIEWER ================= */
+
+#viewer{
+
+    display:none;
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(0,0,0,.95);
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:5000;
+
+}
+
+#viewer img{
+
+    max-width:95%;
+
+    max-height:90%;
+
+    border-radius:15px;
+
+}
+
+#close{
+
+    position:absolute;
+
+    top:20px;
+
+    right:35px;
+
+    color:white;
+
+    font-size:55px;
+
+    cursor:pointer;
+
+}
+
+
+/* ================= FOOTER ================= */
+
+footer{
+
+    text-align:center;
+
+    background:#1b2f6a;
+
+    color:white;
+
+    padding:35px 20px;
+
+}
+
+
+footer h3{
+
+    font-size:28px;
+
+    margin-bottom:10px;
+
+}
+
+
+footer p{
+
+    margin:8px 0;
+
+    font-size:16px;
+
+    opacity:.9;
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media(max-width:768px){
+
+.logo{
+
+width:90px;
+
+}
+
+.logo-area h1{
+
+font-size:30px;
+
+}
+
+.hero h2{
+
+font-size:28px;
+
+}
+
+.hero p{
+
+font-size:17px;
+
+}
+
+.slider-container{
+
+flex-direction:column;
+
+}
+
+.nav-btn{
+
+width:50px;
+
+height:50px;
+
+font-size:25px;
+
+}
+
+nav a{
+
+font-size:14px;
+
+padding:10px 15px;
+
+}
+
+.contact-card{
+
+padding:25px;
+
+}
+
+}
+
+.messenger-btn{
+
+    position:fixed;
+
+    bottom:25px;
+
+    right:25px;
+
+    width:60px;
+
+    height:60px;
+
+    background:#0084ff;
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:30px;
+
+    text-decoration:none;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+
+    transition:0.3s ease;
+
+    z-index:999;
+
+}
+
+
+.messenger-btn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 12px 25px rgba(0,0,0,.35);
+
+}
+
+.contact-btn{
+
+    display:inline-block;
+
+    min-width:250px;
+
+    margin:10px 0;
+
+    padding:14px 25px;
+
+    background:#1b2f6a;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:40px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    text-align:center;
+
+    transition:0.3s ease;
+
+    cursor:pointer;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.20);
+
+}
+
+.contact-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 25px rgba(0,0,0,.30);
+
+}
+
+/* ==========================
+   FADE-IN ANIMATION
+========================== */
+
+.fade-in{
+
+    opacity:0;
+
+    transform:translateY(50px) scale(0.98);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+
+}
+
+.fade-in.show{
+
+    opacity:1;
+
+    transform:translateY(0) scale(1);
+
+}
+
+/* Animation Delays */
+
+.hero.fade-in{
+
+    transition-delay:0.1s;
+
+}
+
+#menu.fade-in{
+
+    transition-delay:0.2s;
+
+}
+
+#contact.fade-in{
+
+    transition-delay:0.3s;
+
+}
+
+/* ==========================
+   LOADING SCREEN
+========================== */
+
+#loader{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    background:#ffffff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:99999;
+
+    transition:opacity .6s ease, visibility .6s ease;
+
+}
+
+#loader.hide{
+
+    opacity:0;
+
+    visibility:hidden;
+
+}
+
+.loader-content{
+
+    text-align:center;
+
+}
+
+.loader-logo{
+
+    width:120px;
+
+    margin-bottom:20px;
+
+    animation:logoFloat 2s ease-in-out infinite;
+
+}
+
+.loader-content h1{
+
+    color:#1b2f6a;
+
+    font-size:40px;
+
+    margin-bottom:10px;
+
+}
+
+.loader-content p{
+
+    color:#777;
+
+    margin-bottom:25px;
+
+    font-size:18px;
+
+}
+
+.loader-spinner{
+
+    width:45px;
+
+    height:45px;
+
+    border:5px solid #ddd;
+
+    border-top:5px solid #1b2f6a;
+
+    border-radius:50%;
+
+    margin:auto;
+
+    animation:spin 1s linear infinite;
+
+}
+
+@keyframes spin{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+@keyframes logoFloat{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+}
+
+/* ==========================
+   SCROLL TO TOP BUTTON
+========================== */
+
+#topBtn{
+
+    position:fixed;
+
+    bottom:100px;
+
+    right:25px;
+
+    width:55px;
+
+    height:55px;
+
+    background:#1b2f6a;
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-decoration:none;
+
+    font-size:24px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+
+    transition:all .3s ease;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    z-index:998;
+
+}
+
+#topBtn.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+#topBtn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 12px 25px rgba(0,0,0,.35);
+
+}
+
+/* Mobile Optimization */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    -webkit-tap-highlight-color: transparent;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+button,
+a {
+    touch-action: manipulation;
+}
